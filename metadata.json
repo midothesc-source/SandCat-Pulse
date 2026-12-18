@@ -1,0 +1,6 @@
+{
+  "name": "SandCat Pulse",
+  "description": "Offline-first 60-second situational English trainer for B1-B1+ learners with Egyptian Arabic feedback, mistake tracking, and customizable themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

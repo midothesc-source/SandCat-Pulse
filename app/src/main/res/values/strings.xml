@@ -1,0 +1,211 @@
+<resources>
+    <string name="app_name">SandCat Pulse</string>
+    <string name="app_full_title">SandCat Pulse — Quick Situational Trainer</string>
+    <string name="app_arabic_subtitle">نبض المواقف</string>
+    <string name="cefr_level_badge">B1–B1+ Offline</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_home_ar">الرئيسية</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_categories_ar">الأقسام</string>
+    <string name="nav_mistakes">Mistakes</string>
+    <string name="nav_mistakes_ar">الأخطاء</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_settings_ar">الإعدادات</string>
+
+    <!-- Home Stats -->
+    <string name="stat_xp_label">XP</string>
+    <string name="stat_xp_ar">نقاط</string>
+    <string name="stat_streak_label">Daily Streak</string>
+    <string name="stat_streak_ar">السلسلة</string>
+    <string name="stat_streak_days_format">%1$d days</string>
+    <string name="stat_streak_day_single">1 day</string>
+    <string name="stat_accuracy_label">Accuracy</string>
+    <string name="stat_accuracy_ar">الدقة</string>
+    <string name="stat_accuracy_percent_format">%1$d%%</string>
+
+    <!-- Hero CTA -->
+    <string name="hero_kicker">60-SECOND SITUATIONAL DRILL</string>
+    <string name="hero_title">Sharpen real-world English in 60 seconds</string>
+    <string name="hero_subtitle_ar">تدرّب على مواقف حقيقية بسرعة وثقة — بدون إنترنت</string>
+    <string name="cta_start_drill">Start 60s Drill</string>
+    <string name="cta_start_drill_ar">ابدأ تمرين ٦٠ ثانية</string>
+
+    <!-- Categories -->
+    <string name="section_categories_title">Situational Tracks</string>
+    <string name="section_categories_ar">أقسام المواقف</string>
+    <string name="cat_all_filter">All</string>
+    <string name="cat_complaints">Complaints</string>
+    <string name="cat_complaints_ar">الشكاوى</string>
+    <string name="cat_complaints_hint">Polite firmness &amp; fixes</string>
+    <string name="cat_interviews">Interviews</string>
+    <string name="cat_interviews_ar">مقابلات العمل</string>
+    <string name="cat_interviews_hint">Clear, confident answers</string>
+    <string name="cat_requests">Requests</string>
+    <string name="cat_requests_ar">الطلبات</string>
+    <string name="cat_requests_hint">Natural everyday favors</string>
+    <string name="cat_apologies">Apologies</string>
+    <string name="cat_apologies_ar">الاعتذار</string>
+    <string name="cat_apologies_hint">Own it &amp; move forward</string>
+    <string name="cat_debates">Debates</string>
+    <string name="cat_debates_ar">النقاشات</string>
+    <string name="cat_debates_hint">Disagree smoothly &amp; back up your point</string>
+    <string name="cat_scenarios_count_format">%1$d/%2$d unlocked</string>
+    <string name="cat_practice_track">Practice Track</string>
+    <string name="cat_free_badge">Free</string>
+    <string name="cat_vip_badge">VIP</string>
+
+    <!-- Tone Goals -->
+    <string name="tone_goal_label">Tone Goal: %1$s</string>
+    <string name="tone_formal">Formal</string>
+    <string name="tone_natural">Natural</string>
+    <string name="tone_firm">Firm</string>
+    <string name="tone_polite">Polite</string>
+
+    <!-- Drill Engine -->
+    <string name="drill_mode_mixed">60s Mixed Drill</string>
+    <string name="drill_mode_retry">Mistake Retry</string>
+    <string name="drill_question_progress">Situation %1$d of %2$d</string>
+    <string name="drill_seconds_format">%1$ds</string>
+    <string name="drill_hurry_label">Final 10s!</string>
+    <string name="drill_pause_cd">Pause timer</string>
+    <string name="drill_resume_cd">Resume timer</string>
+    <string name="drill_paused_title">Drill Paused</string>
+    <string name="drill_paused_ar">التمرين متوقف مؤقتاً</string>
+    <string name="drill_paused_resume">Resume Drill</string>
+    <string name="drill_speak_prompt_cd">Listen to situation in English</string>
+    <string name="drill_speak_option_cd">Listen to option in English</string>
+    <string name="drill_speak_reply_cd">Listen to ideal reply</string>
+    <string name="drill_listen_label">Listen</string>
+    <string name="drill_listen_unavailable_label">Audio Off</string>
+    <string name="drill_tts_unavailable">Speech unavailable on this device</string>
+    <string name="drill_feedback_correct_title">Spot on! +25 XP</string>
+    <string name="drill_feedback_wrong_title">Good try • +5 XP</string>
+    <string name="drill_feedback_tone_label">Tone: %1$s</string>
+    <string name="drill_feedback_best_tone_label">Best tone: %1$s</string>
+    <string name="drill_next_situation">Next Situation</string>
+    <string name="drill_next_situation_ar">الموقف التالي</string>
+    <string name="drill_finish_summary">View Summary</string>
+    <string name="drill_finish_summary_ar">عرض النتيجة</string>
+
+    <!-- End-of-Session Summary -->
+    <string name="summary_time_up_badge">Time’s Up!</string>
+    <string name="summary_completed_badge">Drill Complete</string>
+    <string name="summary_title">Session Summary</string>
+    <string name="summary_subtitle_ar">ملخص جلسة التدريب</string>
+    <string name="summary_score_label">Score</string>
+    <string name="summary_accuracy_label">Accuracy</string>
+    <string name="summary_xp_earned_label">XP Earned</string>
+    <string name="summary_xp_plus_format">+%1$d XP</string>
+    <string name="summary_weak_tones_title">Tone Traps to Watch</string>
+    <string name="summary_weak_tones_ar">نغمات محتاجة تركيز أكتر</string>
+    <string name="summary_no_weak_tones">Clean tone control! No tone traps missed in this session.</string>
+    <string name="summary_no_weak_tones_ar">تحكم ممتاز في النبرة! مفيش أخطاء في الجلسة دي.</string>
+    <string name="summary_play_again">Play Again</string>
+    <string name="summary_play_again_ar">العب تاني</string>
+    <string name="summary_back_home">Back to Home</string>
+
+    <!-- Upgraded Mistakes Tab -->
+    <string name="mistakes_screen_title">Mistake Review</string>
+    <string name="mistakes_screen_ar">مراجعة الأخطاء</string>
+    <string name="mistakes_empty_title">No Mistakes Logged Yet</string>
+    <string name="mistakes_empty_ar">مفيش أخطاء متسجلة لحد دلوقتي</string>
+    <string name="mistakes_empty_body">Complete a 60-second drill and any tricky situation you miss will appear here for 1-tap offline practice.</string>
+    <string name="mistakes_filter_empty">No saved mistakes in this category.</string>
+    <string name="mistakes_count_badge_format">%1$d to review</string>
+    <string name="mistakes_resolved_badge">Resolved</string>
+    <string name="mistakes_clear_resolved">Clear Resolved (%1$d)</string>
+    <string name="mistakes_your_wrong_pick">Your Last Choice</string>
+    <string name="mistakes_ideal_answer">Correct Answer</string>
+    <string name="mistakes_picked_tone_format">Picked: %1$s</string>
+    <string name="mistakes_retry_cta">Retry Mistake</string>
+    <string name="mistakes_retry_ar">أعد المحاولة</string>
+    <string name="mistakes_practice_again_cta">Practice Again</string>
+    <string name="mistakes_focused_title">Focused Mistake Practice</string>
+    <string name="mistakes_focused_ar">تدريب سريع على الموقف</string>
+    <string name="mistakes_focused_done">Done</string>
+
+    <!-- VIP Gate -->
+    <string name="vip_home_chip_locked">VIP Pack (5 Locked)</string>
+    <string name="vip_home_chip_unlocked">VIP Active</string>
+    <string name="vip_banner_locked_title">5 Bonus VIP Scenarios Locked</string>
+    <string name="vip_banner_locked_ar">٥ مواقف إضافية متقدمة — افتحهم بكود التجربة</string>
+    <string name="vip_banner_unlocked_title">VIP Pack Active (15/15)</string>
+    <string name="vip_banner_unlocked_ar">كل المواقف مفتوحة بالكامل بدون إنترنت</string>
+    <string name="vip_unlock_cta">Unlock VIP</string>
+    <string name="vip_manage_cta">Manage</string>
+    <string name="vip_modal_title">Unlock SandCat VIP</string>
+    <string name="vip_modal_subtitle_ar">افتح ٥ مواقف B1+ إضافية في كل الأقسام</string>
+    <string name="vip_modal_desc">Enter your local preview code to unlock all 5 bonus VIP scenarios offline on this device.</string>
+    <string name="vip_modal_active_title">VIP Pack Unlocked!</string>
+    <string name="vip_modal_active_ar">تم تفعيل باقة VIP — كل الـ ١٥ موقف مفتوحين</string>
+    <string name="vip_modal_active_desc">All 5 bonus B1+ scenarios across Complaints, Interviews, Requests, Apologies, and Debates are now active offline. You can re-lock them below to test the VIP gate again.</string>
+    <string name="vip_code_label">Access Code</string>
+    <string name="vip_code_placeholder">SANDCAT-VIP</string>
+    <string name="vip_code_hint">Preview code: SANDCAT-VIP</string>
+    <string name="vip_code_invalid">Invalid code. Try SANDCAT-VIP.</string>
+    <string name="vip_confirm_cta">Unlock Now</string>
+    <string name="vip_reset_lock_cta">Lock VIP (Test Reset)</string>
+    <string name="vip_done_cta">Done</string>
+    <string name="vip_cancel_cta">Cancel</string>
+    <string name="vip_locked_cd">VIP scenario locked, tap to unlock</string>
+
+    <!-- Theme Switcher & Settings -->
+    <string name="theme_toggle_cd">Switch color theme</string>
+    <string name="theme_sheet_title">Visual Theme</string>
+    <string name="theme_sheet_subtitle_ar">اختر المظهر المفضل — يُحفظ تلقائياً على جهازك</string>
+    <string name="theme_black_gold">Black &amp; Gold</string>
+    <string name="theme_black_gold_ar">أسود وذهبي مستقبلي</string>
+    <string name="theme_black_gold_desc">Obsidian surfaces with luminous metallic gold</string>
+    <string name="theme_desert_parchment">Desert Parchment</string>
+    <string name="theme_desert_parchment_ar">ورق الصحراء الدافئ</string>
+    <string name="theme_desert_parchment_desc">Warm parchment paper, deep ink &amp; bronze</string>
+    <string name="theme_slate_night">Slate Night</string>
+    <string name="theme_slate_night_ar">ليل أزرق داكن</string>
+    <string name="theme_slate_night_desc">Deep slate blue with crisp cyan &amp; amber</string>
+    <string name="theme_active_badge">Active</string>
+    <string name="theme_saved_locally_note">Saved offline on this device</string>
+
+    <string name="settings_title">Preferences &amp; Theme</string>
+    <string name="settings_subtitle_ar">الإعدادات والمظهر</string>
+    <string name="settings_audio_title">Speech &amp; Pronunciation</string>
+    <string name="settings_audio_ar">الصوت والنطق الإنجليزي</string>
+    <string name="settings_auto_pronounce_title">Auto-pronounce replies</string>
+    <string name="settings_auto_pronounce_ar">نطق الإجابة المثالية تلقائياً بعد الاختيار</string>
+    <string name="settings_auto_pronounce_desc">Off by default to save battery and prevent unexpected audio.</string>
+    <string name="settings_offline_title">Offline Resilience &amp; Backup</string>
+    <string name="settings_offline_ar">يعمل ١٠٠٪ بدون إنترنت — نسخ احتياطي واستعادة</string>
+    <string name="settings_offline_body">All 15 scenarios, XP, daily streak, accuracy, mistakes, VIP activation, and visual theme stay stored privately on your device with zero external API calls.</string>
+    <string name="offline_status_badge">100% Offline • 0 External APIs</string>
+    <string name="offline_status_home_chip">Offline</string>
+    <string name="backup_export_cta">Export JSON</string>
+    <string name="backup_import_cta">Import JSON</string>
+    <string name="backup_export_title">Export Progress Backup</string>
+    <string name="backup_export_ar">انسخ أو شارك نسخة من تقدمك</string>
+    <string name="backup_copy_cta">Copy JSON</string>
+    <string name="backup_share_cta">Share</string>
+    <string name="backup_copied_toast">Backup JSON copied to clipboard</string>
+    <string name="backup_import_title">Import Progress Backup</string>
+    <string name="backup_import_ar">الصق كود النسخة الاحتياطية للاستعادة</string>
+    <string name="backup_import_placeholder">Paste exported SandCat Pulse JSON here…</string>
+    <string name="backup_paste_cta">Paste</string>
+    <string name="backup_apply_cta">Restore Backup</string>
+    <string name="backup_import_success_toast">Progress restored successfully!</string>
+    <string name="backup_import_error">Invalid backup JSON. Please paste a valid SandCat Pulse export.</string>
+
+    <string name="settings_reset_progress">Reset All Data</string>
+    <string name="settings_reset_confirm_title">Reset All Local Data?</string>
+    <string name="settings_reset_confirm_body">Step 1 of 2: This will erase your XP, daily streak, accuracy, mistakes, audio preference, and VIP activation.</string>
+    <string name="settings_reset_theme_checkbox">Also reset active theme to Black &amp; Gold</string>
+    <string name="settings_reset_step1_continue">Continue</string>
+    <string name="settings_reset_step2_title">Final Confirmation</string>
+    <string name="settings_reset_step2_body">Step 2 of 2: Are you sure? This action cannot be undone unless you exported a JSON backup first.</string>
+    <string name="settings_reset_step2_back">Go Back</string>
+    <string name="settings_reset_confirm_cta">Confirm Reset</string>
+
+    <string name="splash_tagline">Offline B1–B1+ Situational Trainer</string>
+    <string name="back_button_cd">Navigate back</string>
+    <string name="logo_cd">SandCat Pulse emblem</string>
+    <string name="hero_art_cd">Futuristic golden desert dunes artwork</string>
+</resources>
